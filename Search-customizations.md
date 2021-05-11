@@ -3,7 +3,7 @@ Details the customizations done to search results found at [/resources](https://
 This work is primarily done in [The WRI search module](https://github.com/thinkshout/wri_sites/tree/main/modules/wri_search)
 
 ## The basics
-These views are Page displays of Solr-generated listings, filterable by facets and exposed filters. Generally they are working with the configuration you get out of the box, but we did customize some plugins and add some patches to get things working the way they do. Those are noted below.
+These views are Page displays of Solr-generated listings, filterable by facets and exposed filters. Generally they work with the configuration you get out of the box from contrib modules, but we did customize some plugins and add some patches to get things working the way they do. Those are noted below.
 
 ## What modules support this?
 
