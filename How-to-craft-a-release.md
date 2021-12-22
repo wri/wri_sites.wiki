@@ -1,0 +1,19 @@
+After all work is QAed and merged to the `main` branch, cut a release on the main branch by:
+
+1. Checking out the main branch:
+
+```
+git checkout main
+git pull
+```
+
+2. Adding a tag:
+
+```
+git tag -a "v1.0.XX" -m "Release 1.0.XX - bug fixes, etc"
+git push --tags
+```
+
+3. Crafting a release from the tag by visiting https://github.com/wri/wri_sites/releases/new and finding the tag you just created.
+
+Upstream repos can now pull down the latest release by running `composer update wri/wri_sites`. It may take up to 10 minutes for packagist to see the new release.
