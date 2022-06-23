@@ -10,7 +10,7 @@ git pull
 2. Adding a tag (create one higher than the highest at https://github.com/wri/wri_sites/tags):
 
 ```
-git tag -a "v1.0.XX" -m "Release 1.0.XX - bug fixes, etc"
+git tag -a "9.0.X" -m "Release 9.0.X - bug fixes, etc"
 git push --tags
 ```
 
