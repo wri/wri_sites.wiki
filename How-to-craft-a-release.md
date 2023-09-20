@@ -1,6 +1,6 @@
 After all work is QAed and merged to the `main` branch, cut a release on the main branch by:
 
-1. Checking out the main branch:
+1. Checking out the main branch (on the `wri/wri_sites` repo):
 
 ```
 git checkout main
