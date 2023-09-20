@@ -14,6 +14,6 @@ git tag -a "9.0.X" -m "Release 9.0.X - bug fixes, etc"
 git push --tags
 ```
 
-3. Crafting a release from the tag by visiting https://github.com/wri/wri_sites/releases/new and finding the tag you just created.
+3. (Optional) Crafting a release from the tag by visiting https://github.com/wri/wri_sites/releases/new and finding the tag you just created.
 
 Upstream repos can now pull down the latest release by running `composer require wri/wri_sites`. It may take up to 10 minutes for packagist to see the new release.
