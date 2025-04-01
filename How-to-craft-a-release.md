@@ -3,6 +3,7 @@ After all work is QAed and merged to the `main` branch, cut a release on the mai
 1. Checking out the main branch (on the `wri/wri_sites` repo):
 
 ```
+cd web/profiles/contrib/wri_sites # if you're in a single site's github root folder.
 git checkout main
 git pull
 ```
@@ -14,6 +15,8 @@ git tag -a "9.0.X" -m "Release 9.0.X - bug fixes, etc"
 git push --tags
 ```
 
-3. (Optional) Crafting a release from the tag by visiting https://github.com/wri/wri_sites/releases/new and finding the tag you just created.
+3. Make sure the release tag shows up at https://github.com/wri/wri_sites/tags
+
+4. (Optional) Crafting a release from the tag by visiting https://github.com/wri/wri_sites/releases/new and finding the tag you just created.
 
 Upstream repos can now pull down the latest release by running `composer require wri/wri_sites`. It may take up to 10 minutes for packagist to see the new release.
