@@ -3,7 +3,8 @@ After all work is QAed and merged to the `main` branch, cut a release on the mai
 1. Checking out the main branch (on the `wri/wri_sites` repo):
 
 ```
-cd web/profiles/contrib/wri_sites # if you're in a single site's github root folder.
+git clone git@github.com:wri/wri_sites.git
+cd wri_sites
 git checkout main
 git pull
 ```
