@@ -8,7 +8,7 @@ cd wri_sites
 git checkout main
 git pull
 ```
-
+2. Determine the tag number. If this is a **Flagship** deploy, aka a new release, increment the second number: 10.**5**.0. If this is an IO deployment, or a release to fix bugs in the last deployment, increment the third number: 10.5.1
 2. Adding a tag (create one higher than the highest at https://github.com/wri/wri_sites/tags):
 
 ```
